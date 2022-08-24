@@ -10,4 +10,4 @@ Collate offers utilities for conveniently developing tModLoader mods from any di
 
 ## Getting Started
 
-See the guide on [getting started](getting_started).
+See the guide on [getting started](Getting-Started).
