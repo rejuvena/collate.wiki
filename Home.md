@@ -1,4 +1,4 @@
-> [/](https://github.com/rejuvena/collate/wiki) » [Home](Home)
+> [~/](https://github.com/rejuvena/collate/wiki) » **Home**
 
 Welcome to **Collate** an open-source alternative to [_tModLoader_](https://github.com/tModLoader/tModLoader)'s default mod build toolchain.
 
